@@ -1,0 +1,57 @@
+/*font-family: 'Cursed Timer ULiL', sans-serif;*/
+
+body {
+    margin: 0;
+    text-align: center;
+    background-color: #1B244A;
+}
+
+.heading {
+    font-size: 40px;
+    color: white;
+}
+
+.bottom-margin {
+    margin: 20px 0px 10px 0px;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+}
+
+.scoreboard {
+    display: flex;
+    background-color: black;
+    border-radius: 8px;
+    width: 155px;
+    height: 120px;
+
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    justify-content: center;
+    align-items: center;
+    color: #F94F6D;
+    font-size: 90px;
+    
+
+}
+
+.btn-light {
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    border-radius: 5px;
+    font-size: 16px;
+    border: 1px solid #9AABD8;
+    color: #9AABD8;
+    padding: 10px;
+    cursor: pointer;
+    
+    background: none;
+}
+
+.button-layout {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-around;
+}
+
+
