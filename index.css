@@ -7,7 +7,7 @@ body {
 }
 
 .heading {
-    font-size: 40px;
+    font-size: 50px;
     color: white;
 }
 
@@ -15,7 +15,7 @@ body {
     margin: 20px 0px 10px 0px;
 }
 
-.container{
+.container {
     display: flex;
     justify-content: space-around;
 }
@@ -32,7 +32,7 @@ body {
     align-items: center;
     color: #F94F6D;
     font-size: 90px;
-    
+
 
 }
 
@@ -44,7 +44,7 @@ body {
     color: #9AABD8;
     padding: 10px;
     cursor: pointer;
-    
+
     background: none;
 }
 
@@ -53,5 +53,3 @@ body {
     display: flex;
     justify-content: space-around;
 }
-
-
